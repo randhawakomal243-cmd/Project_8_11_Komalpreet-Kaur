@@ -2,7 +2,7 @@
 Project: Personal Budget Tracker
 Author: Komalpreet Kaur
 Purpose: This file contains the Transaction class and its child classes.
-Date: July 2026
+Date: July 07, 2026
 """
 
 class Transaction:
