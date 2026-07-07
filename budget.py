@@ -2,7 +2,7 @@
 Project: Personal Budget Tracker
 Author: Komalpreet Kaur
 Purpose: This file contains the BudgetManager class used to manage income and expenses.
-Date: July 2026
+Date: July 07,2026
 """
 
 from transaction import Income, Expense
